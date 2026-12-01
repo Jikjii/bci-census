@@ -1,7 +1,15 @@
 {
   "first_run": false,
-  "since": "2026-11-16",
+  "since": "2026-11-23",
   "floor_before": 104,
   "floor_after": 104,
-  "items": []
+  "items": [
+    {
+      "kind": "status_change",
+      "program": "neuralink",
+      "title": "NCT06429735: Precise Robotically IMplanted Brain-Computer InterfacE",
+      "detail": "Status: recruiting → active not recruiting",
+      "url": "https://clinicaltrials.gov/study/NCT06429735"
+    }
+  ]
 }
