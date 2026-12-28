@@ -1,0 +1,22 @@
+{
+  "first_run": false,
+  "since": "2026-12-21",
+  "floor_before": 104,
+  "floor_after": 104,
+  "items": [
+    {
+      "kind": "new_trial",
+      "program": "blackrock",
+      "title": "NCT08011432: Intraoperative Recordings of Speech Production in Broca's Area During Awake Brain Surgery",
+      "detail": "New acute BCI trial, recruiting",
+      "url": "https://clinicaltrials.gov/study/NCT08011432"
+    },
+    {
+      "kind": "new_trial",
+      "program": "academic-other",
+      "title": "NCT08011445: Acute Intraoperative Recordings With a High-Density ECoG Array During Brain Tumor Surgery",
+      "detail": "New acute BCI trial, recruiting",
+      "url": "https://clinicaltrials.gov/study/NCT08011445"
+    }
+  ]
+}
